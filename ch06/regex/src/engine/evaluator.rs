@@ -17,7 +17,7 @@ pub enum EvalError {
 
 impl Display for EvalError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "CodeGenError: {:?}", self)
+        write!(f, "EvalError: {:?}", self)
     }
 }
 
